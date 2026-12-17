@@ -1,10 +1,18 @@
 {
   "category": "",
   "contact": "",
-  "description": "Time, durations, and time zones",
+  "description": "Time and duration operations",
   "keywords": [],
   "name": "time",
   "releases": [{
+                 "dependencies": ["strings@1.2.0"],
+                 "deps": ["strings@1.2.0"],
+                 "dev-dependencies": ["testworks", "sphinx-extensions"],
+                 "license": "Unknown",
+                 "url": "https://github.com/cgay/time",
+                 "version": "0.2.0"
+               },
+               {
                  "dependencies": ["strings@1.2.0"],
                  "deps": ["strings@1.2.0"],
                  "dev-dependencies": ["testworks", "sphinx-extensions"],
