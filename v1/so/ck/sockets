@@ -1,0 +1,16 @@
+{
+  "category": "",
+  "contact": "https://github.com/cgay/sockets/issues",
+  "description": "Sockets library",
+  "keywords": ["network"],
+  "name": "sockets",
+  "releases": [{
+                 "dependencies": ["strings@1.1.0", "uncommon-dylan"],
+                 "deps": ["strings@1.1.0", "uncommon-dylan"],
+                 "dev-dependencies": ["testworks"],
+                 "license": "MIT",
+                 "license-url": "",
+                 "url": "https://github.com/cgay/sockets",
+                 "version": "0.1.0"
+               }]
+}
