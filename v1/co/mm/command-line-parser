@@ -5,6 +5,14 @@
   "keywords": ["cli", "flags"],
   "name": "command-line-parser",
   "releases": [{
+                 "dependencies": ["columnist", "strings@2.0.0"],
+                 "deps": ["columnist", "strings@2.0.0"],
+                 "dev-dependencies": ["sphinx-extensions", "testworks"],
+                 "license": "Unknown",
+                 "url": "https://github.com/dylan-lang/command-line-parser",
+                 "version": "3.3.0"
+               },
+               {
                  "dependencies": ["strings@1.0.0"],
                  "deps": ["strings@1.0.0"],
                  "dev-dependencies": ["sphinx-extensions", "testworks@2.0.0"],

@@ -1,10 +1,21 @@
 {
-  "category": "development tools",
-  "contact": "dylan-lang@googlegroups.com",
-  "description": "Language Server Protocol",
-  "keywords": ["lsp"],
+  "category": "",
+  "contact": "",
+  "description": "Language Server Protocol implementation",
+  "keywords": [],
   "name": "lsp-dylan",
   "releases": [{
+                 "dependencies": ["command-line-parser", "deft", "json",
+                                  "logging", "uncommon-dylan"],
+                 "deps": ["command-line-parser", "deft", "json", "logging",
+                          "uncommon-dylan"],
+                 "dev-dependencies": ["sphinx-extensions", "testworks",
+                                      "vscode-dylan"],
+                 "license": "Unknown",
+                 "url": "https://github.com/dylan-lang/lsp-dylan",
+                 "version": "0.3.0"
+               },
+               {
                  "dependencies": ["command-line-parser@3.1.0",
                                   "dylan-tool@0.11.1", "json@1.0.0",
                                   "logging@2.1.0", "uncommon-dylan@0.2.0"],

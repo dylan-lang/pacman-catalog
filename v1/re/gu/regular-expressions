@@ -5,6 +5,14 @@
   "keywords": [],
   "name": "regular-expressions",
   "releases": [{
+                 "dependencies": ["strings@2.0.0"],
+                 "deps": ["strings@2.0.0"],
+                 "dev-dependencies": ["testworks", "sphinx-extensions"],
+                 "license": "Unknown",
+                 "url": "https://github.com/dylan-lang/regular-expressions",
+                 "version": "0.2.1"
+               },
+               {
                  "dependencies": ["strings@1.1.0"],
                  "deps": ["strings@1.1.0"],
                  "dev-dependencies": ["testworks"],

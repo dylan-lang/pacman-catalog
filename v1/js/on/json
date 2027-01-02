@@ -1,10 +1,18 @@
 {
   "category": "",
-  "contact": "dylan-lang@googlegroups.com",
+  "contact": "",
   "description": "Convert to/from JSON format",
-  "keywords": ["data", "formats"],
+  "keywords": ["workspace", "package"],
   "name": "json",
   "releases": [{
+                 "dependencies": ["strings@2.0.0"],
+                 "deps": ["strings@2.0.0"],
+                 "dev-dependencies": ["testworks", "sphinx-extensions"],
+                 "license": "Unknown",
+                 "url": "https://github.com/dylan-lang/json",
+                 "version": "1.1.3"
+               },
+               {
                  "dependencies": ["strings@1.2.0"],
                  "deps": ["strings@1.2.0"],
                  "dev-dependencies": ["testworks", "sphinx-extensions"],
